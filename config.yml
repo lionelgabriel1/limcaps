@@ -1,0 +1,31 @@
+# Configurações gerais do site
+site:
+  name: "Limcaps"
+  title: "Limcaps - Aumente Seu Tamanho Naturalmente"
+  description: "Fórmula revolucionária para aumento natural e seguro. Resultados comprovados cientificamente."
+  whatsapp: "5511999999999"
+  email: "contato@limcaps.com.br"
+  
+# Cores do tema
+theme:
+  primary: "#667eea"
+  secondary: "#764ba2"
+  accent: "#4f46e5"
+  success: "#10b981"
+  warning: "#f59e0b"
+  danger: "#ef4444"
+
+# Configurações de SEO
+seo:
+  keywords: "aumento natural, suplemento masculino, limcaps, potência masculina"
+  og_image: "https://example.com/og-image.jpg"
+  
+# Configurações de pagamento
+payment:
+  currency: "BRL"
+  currency_symbol: "R$"
+  
+# Configurações de entrega
+shipping:
+  free_shipping_threshold: 150
+  default_shipping_cost: 15

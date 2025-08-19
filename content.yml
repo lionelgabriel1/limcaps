@@ -1,0 +1,127 @@
+# Conteúdo da landing page
+hero:
+  title: "O TAMANHO DO SEU PÊNIS ESTÁ DESTRUINDO SUA CONFIANÇA NA CAMA?"
+  subtitle: "Descubra a fórmula revolucionária que está transformando a vida íntima de milhares de homens"
+  description: "Limcaps é a solução natural e cientificamente comprovada para aumentar o tamanho e melhorar a performance masculina de forma segura e definitiva."
+  cta_text: "QUERO AUMENTAR MEU PÊNIS"
+  
+# Produtos/Planos
+products:
+  - id: 1
+    name: "1 Frasco Limcaps"
+    description: "Tratamento de 1 mês"
+    price: 97
+    original_price: 197
+    discount: 51
+    popular: false
+    benefits:
+      - "30 cápsulas"
+      - "Fórmula concentrada"
+      - "Resultados em 30 dias"
+      
+  - id: 2
+    name: "2 Frascos Limcaps"
+    description: "Tratamento de 2 meses (RECOMENDADO)"
+    price: 167
+    original_price: 394
+    discount: 58
+    popular: true
+    benefits:
+      - "60 cápsulas"
+      - "Fórmula concentrada"
+      - "Resultados duradouros"
+      - "Frete GRÁTIS"
+
+# Benefícios principais
+benefits:
+  title: "AS 3 FRUSTRAÇÕES QUE TE IMPEDEM NA HORA H:"
+  items:
+    - title: "FALTA DE CONFIANÇA"
+      description: "Você se sente inseguro e envergonhado com o tamanho do seu pênis, afetando sua autoestima e relacionamentos."
+      icon: "😔"
+      
+    - title: "PERFORMANCE RUIM"
+      description: "Sua performance na cama não está à altura das suas expectativas, causando frustração e ansiedade."
+      icon: "😰"
+      
+    - title: "RELACIONAMENTOS AFETADOS"
+      description: "A insegurança está prejudicando seus relacionamentos íntimos e sua vida sexual."
+      icon: "💔"
+
+# Ciência e tecnologia
+science:
+  title: "A BOA NOTÍCIA? A GENÉTICA NÃO É SEU DESTINO FINAL."
+  description: "A ciência já provou que é possível estimular o crescimento natural do pênis através da ativação de células específicas responsáveis pelo desenvolvimento dos tecidos."
+  
+technology:
+  title: "A FÓRMULA QUE LIBERTA SEU POTENCIAL: LIMCAPS"
+  description: "Limcaps é uma combinação única de ingredientes naturais que trabalham em sinergia para estimular o crescimento celular e melhorar a circulação sanguínea na região genital."
+  
+  features:
+    - title: "SUPER ABSORÇÃO BIOLÓGICA"
+      description: "Nossa fórmula exclusiva garante máxima absorção dos nutrientes pelo organismo."
+      
+    - title: "PERMANÊNCIA E CRESCIMENTO"
+      description: "Os resultados são permanentes e progressivos, com crescimento contínuo durante o tratamento."
+      
+    - title: "AUMENTO TRANSPARENTE POTENCIALIZADA"
+      description: "Tecnologia avançada que potencializa os efeitos naturais de crescimento."
+
+# Especialista
+expert:
+  name: "Dr. Sávio Andrade"
+  title: "Urologista - CRM 12345"
+  description: "Formado pela USP com especialização em andrologia e medicina sexual. Mais de 15 anos de experiência no tratamento de disfunções sexuais masculinas."
+  quote: "Limcaps representa um avanço significativo no tratamento natural para aumento peniano. Os resultados clínicos são impressionantes e seguros."
+  
+# Depoimentos
+testimonials:
+  - name: "Ricardo S."
+    age: 34
+    location: "São Paulo, SP"
+    text: "Em 2 meses ganhei 4cm! Minha autoestima voltou e minha esposa está muito mais satisfeita. Recomendo!"
+    rating: 5
+    
+  - name: "Carlos M."
+    age: 28
+    location: "Rio de Janeiro, RJ"
+    text: "Estava cético no início, mas os resultados falam por si só. Aumentei 3cm em 45 dias. Produto incrível!"
+    rating: 5
+    
+  - name: "Fernando L."
+    age: 41
+    location: "Belo Horizonte, MG"
+    text: "Depois dos 40 achei que não tinha mais jeito. Limcaps me provou o contrário. Ganhei confiança e tamanho!"
+    rating: 5
+
+# FAQ
+faq:
+  - question: "Como funciona o Limcaps?"
+    answer: "Limcaps atua estimulando a produção de células responsáveis pelo crescimento dos tecidos penianos, promovendo aumento natural e seguro."
+    
+  - question: "O tratamento tem efeitos colaterais?"
+    answer: "Limcaps é 100% natural e não possui efeitos colaterais conhecidos. É seguro para uso contínuo."
+    
+  - question: "Em quanto tempo verei os primeiros resultados?"
+    answer: "Os primeiros resultados podem ser observados entre 15 a 30 dias de uso regular."
+    
+  - question: "Os resultados são permanentes?"
+    answer: "Sim! Os resultados obtidos com Limcaps são permanentes, pois promovem o crescimento real dos tecidos."
+    
+  - question: "Posso usar junto com outros medicamentos?"
+    answer: "Limcaps é natural e compatível com a maioria dos medicamentos. Consulte seu médico em caso de dúvidas."
+
+# Call to actions
+cta:
+  primary: "QUERO AUMENTAR MEU PÊNIS"
+  secondary: "COMPRAR AGORA"
+  whatsapp: "FALAR NO WHATSAPP"
+  
+# Garantias e segurança
+guarantee:
+  title: "GARANTIA DE 30 DIAS"
+  description: "Se não ficar satisfeito, devolvemos 100% do seu dinheiro"
+  
+security:
+  title: "COMPRA 100% SEGURA"
+  description: "Site protegido com certificado SSL e pagamento seguro"
